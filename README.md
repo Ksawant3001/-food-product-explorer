@@ -354,7 +354,7 @@ Planned enhancements to make this project even better:
 
 ## 👨‍💻 Author
 
-**Kaustubh Sawant**
+**Kunal Sawant**
 
 Frontend Developer passionate about React, JavaScript, and creating beautiful user experiences.
 
